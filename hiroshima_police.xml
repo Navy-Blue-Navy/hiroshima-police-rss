@@ -6,6 +6,27 @@
     <description>広島県警察が公表する事件発生・逮捕情報</description>
     <language>ja</language>
     <item>
+      <title>銃砲刀剣類所持等取締法違反（広島中央署）</title>
+      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
+      <description>12月14日、広島市中区大手町4丁目のビルで、包丁を携帯していたとして男（50）を現行犯逮捕。</description>
+      <pubDate>2026-12-14</pubDate>
+      <guid isPermaLink="false">6c4dc4fec21fc511d7b0abcf7f7959c1d3ff7b2d7989e6dc9835edb834d20ef2</guid>
+    </item>
+    <item>
+      <title>住居侵入（広島西署）</title>
+      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
+      <description>12月14日、広島市西区己斐本町2丁目の被害者方に侵入したとして男（45）を現行犯逮捕。</description>
+      <pubDate>2026-12-14</pubDate>
+      <guid isPermaLink="false">1693e7bf975891fec0aa1407772f002abf18c23ff183a8c02cf6c802fea5e9e1</guid>
+    </item>
+    <item>
+      <title>器物損壊（福山東署）</title>
+      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
+      <description>12月14日、福山市霞町1丁目の金融機関のATMコーナーで、同所に設置されたATMに液体をかけて損壊したとして男（34）を逮捕。</description>
+      <pubDate>2026-12-14</pubDate>
+      <guid isPermaLink="false">0c886fe797078a929f1de7963c865c6ab738dc5e23950f7001b04a532a851ad3</guid>
+    </item>
+    <item>
       <title>建物火災（安佐北署）</title>
       <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
       <description>12月11日、広島市安佐北区口田南2丁目で、平屋建ての車両部品加工所が全焼する火災が発生。</description>
@@ -2083,27 +2104,6 @@
       <description>6月13日から9月23日までの間、沖縄県内又は福山市内等において、麻薬を摂取したとして男（52）を逮捕。</description>
       <pubDate>2026-10-15</pubDate>
       <guid isPermaLink="false">6b8e756ebce089204029dc5d889a73a7d74bf7046e02ce3a11d9a4a48f934962</guid>
-    </item>
-    <item>
-      <title>オートバイ盗（福山北署）</title>
-      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
-      <description>3月25日から翌26日までの間、福山市新涯町1丁目の集合住宅駐輪場で、被害者の原動機付自転車を盗んだとして男（29）を逮捕。</description>
-      <pubDate>2026-10-15</pubDate>
-      <guid isPermaLink="false">c4e16a9407ddf0573e518c02f20376c656de975178c1d3634aad95c13c2173cf</guid>
-    </item>
-    <item>
-      <title>暴行（安佐北署）</title>
-      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
-      <description>10月14日、広島市安佐北区落合2丁目の路上で、被害者の顔面をヘルメット越しに手で数回殴打したとして男（57）を現行犯逮捕。</description>
-      <pubDate>2026-10-14</pubDate>
-      <guid isPermaLink="false">0cb099e19e796c95831027cc38118ac3a7defd7d2dc2f834013e3a1bc544ed14</guid>
-    </item>
-    <item>
-      <title>特殊詐欺（呉署、組織犯罪対策第一課）</title>
-      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
-      <description>令和7年11月22日頃から令和8年1月30日までの間、氏名不詳者らが警察官になりすまして、呉市内の被害者に電話をかけるなどし、同人の暗号資産取引にかかる偽造した実況見分調書の画像等を閲覧させたうえ、「東南アジアを拠点とした詐欺グループの一件にあなたが関わっている」「あなたの取引を分析するので、あなたの資産を暗号資産に変えて送金する必要がある」旨のうそを言い、令和7年11月28日から令和8年1月30日までの28回にわたり、被疑者らが管理するアドレスに約2億267万円相当の暗号資産を送信させてだまし取ったとして男（31）を逮捕。</description>
-      <pubDate>2026-10-14</pubDate>
-      <guid isPermaLink="false">ea6e1feee6fa547358c0e97e75738a07b50acd195e91f2f693f94d2a6169ae6f</guid>
     </item>
   </channel>
 </rss>
