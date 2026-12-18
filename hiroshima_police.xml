@@ -6,6 +6,20 @@
     <description>広島県警察が公表する事件発生・逮捕情報</description>
     <language>ja</language>
     <item>
+      <title>器物損壊（広島東署）</title>
+      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
+      <description>12月15日、安芸郡府中町浜田4丁目の民家の玄関ガラスをハンマーで叩き割って損壊したとして女（47）を逮捕。</description>
+      <pubDate>2026-12-17</pubDate>
+      <guid isPermaLink="false">fdb100fffaf21515d46fd0549856b01742e1a8489bd93337d8c44345318ae879</guid>
+    </item>
+    <item>
+      <title>住居侵入、不同意わいせつ等（安佐南署）</title>
+      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
+      <description>8月25日、広島市安佐南区上安1丁目の被害者方に侵入し、就寝中の被害者の下衣をずらして下半身を露出させ、その様子をスマートフォンで撮影したとして男（32）を再逮捕。</description>
+      <pubDate>2026-12-17</pubDate>
+      <guid isPermaLink="false">24f3fc62b1e9d68de6f480431578f823449adb263e96ddb4182136fe629a52ac</guid>
+    </item>
+    <item>
       <title>公務執行妨害（広島中央署）</title>
       <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
       <description>12月16日、広島市中区大手町4丁目のビル内で、対応中の被害者(地方公務員)の背部を拳で数回殴り、同人の職務執行を妨害したとして男（66）を現行犯逮捕。</description>
@@ -2090,20 +2104,6 @@
       <description>10月19日、広島市中区本通の路上で、被害者の頬を手でひっかいたとして男（22）を現行犯逮捕。</description>
       <pubDate>2026-10-16</pubDate>
       <guid isPermaLink="false">dfb4a1529e05976c99f61bfae7434a8b1ab9b82c10303be1801c9c78ec860868</guid>
-    </item>
-    <item>
-      <title>電汽車往来危険（広島西署）</title>
-      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
-      <description>10月5日、広島市西区古江東町の山陽本線下り線軌道敷上に、自転車1台を放置したとして男（46）を逮捕。</description>
-      <pubDate>2026-10-16</pubDate>
-      <guid isPermaLink="false">e3de4b0e4d8f81dbdc274f71d39778394f293e6f1372f820b610d7ff33b62c07</guid>
-    </item>
-    <item>
-      <title>性的姿態等撮影（廿日市署）</title>
-      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
-      <description>10月17日、廿日市市新宮1丁目の家電量販店で、被害者のスカート内にカメラ付き携帯電話機を差し向け、下半身を撮影したとして男（24）を現行犯逮捕。</description>
-      <pubDate>2026-10-16</pubDate>
-      <guid isPermaLink="false">5094bc68c3b257df09d645913ec2a7d9d4e35bc7f7612c09691df0a75398a1bb</guid>
     </item>
   </channel>
 </rss>
