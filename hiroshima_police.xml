@@ -6,6 +6,27 @@
     <description>広島県警察が公表する事件発生・逮捕情報</description>
     <language>ja</language>
     <item>
+      <title>万引き（安佐南署）</title>
+      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
+      <description>12月18日、広島市安佐南区緑井1丁目の商業施設内の書店で、コミック本を盗んだとして男（25）を逮捕。</description>
+      <pubDate>2026-12-24</pubDate>
+      <guid isPermaLink="false">4b007323c1d1cee02953bcec96e286db53425053fe69c5b4d0a6dabb4dd807e7</guid>
+    </item>
+    <item>
+      <title>暴行（安佐北署）</title>
+      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
+      <description>12月24日、広島市安佐北区可部南2丁目のドラッグストアで、被害者の頚部を手で殴るなどしたとして男（76）を現行犯逮捕。</description>
+      <pubDate>2026-12-24</pubDate>
+      <guid isPermaLink="false">4c7cab93a28b1bc0cbbf77494e1405f3be4120d3f31fdba0cc0da53e6a1ece07</guid>
+    </item>
+    <item>
+      <title>傷害（福山北署）</title>
+      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
+      <description>12月24日、福山市駅家町大字倉光の自宅で、被害者甲の胸倉を掴む等の暴行を加え、被害者乙の顔面を蹴るなどし、両名に怪我を負わせたとして男（34）を逮捕。</description>
+      <pubDate>2026-12-24</pubDate>
+      <guid isPermaLink="false">bc73826b85ba02130f2124e19126101d91f6b54d3f045e4972d37a721a5ab23f</guid>
+    </item>
+    <item>
       <title>さい銭ねらい（広島西署）</title>
       <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
       <description>12月12日から同月19日までの間、広島市西区井口2丁目の神社で、さい銭箱から現金を盗んだとして男（49）を逮捕。</description>
@@ -2083,27 +2104,6 @@
       <description>10月22日、広島市中区大手町1丁目の地下街出口階段踊り場で、被害者の胸元にアルコール飲料をかけたとして男（58）を現行犯逮捕。</description>
       <pubDate>2026-10-22</pubDate>
       <guid isPermaLink="false">5264c13fe05594e8b93e5ae5752bdb919e38c5ce9732af26db8cef1bd1354d1c</guid>
-    </item>
-    <item>
-      <title>恐喝（広島中央署、広島東署、繁華街・歓楽街総合対策推進本部）</title>
-      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
-      <description>7月24日、広島市中区大手町2丁目のリサイクルショップで、被害者とすれ違いざまに接触し、「さっきおにいさんとぶつかったときに、これ壊れたんだよね。」「壊れたんやけどどうしたらいいんかね。」などと言って同人を同区中町の宿泊施設まで移動させ、同所で、「おにいさんがぶつかってきたから、ブレスレットが壊れたんよね。」「警察呼んで裁判するか、二人で解決するかどっちがいい。」「修理してもらうのに、手持ちが足りない分の70万円を払ってくれる。」などと言って、現金を要求し、同区小町の集合住宅で現金を脅し取り、その後も同区胡町の路上で、「修理できなかったから、新しいのを買おうと思うんよ。」「足りない分、下ろしてきてほしい。」「足りない分は150万。」などと言って現金を要求し、同区胡町の商業施設で現金を脅し取ったとして男（30）を逮捕。</description>
-      <pubDate>2026-10-22</pubDate>
-      <guid isPermaLink="false">51e27f38ddb064e63e42145373942b81df0daa60283f2b53fe8220ddbec8102a</guid>
-    </item>
-    <item>
-      <title>暴行（広島東署）</title>
-      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
-      <description>6月7日、安芸郡府中町大須2丁目の商業施設で、被害者の胸倉を手で掴むなどしたとして男（31）を逮捕。</description>
-      <pubDate>2026-10-22</pubDate>
-      <guid isPermaLink="false">41e9d7a118eb58eecd4a54fca45331305e9c21d7ba3ebfd99b3429364ad9474d</guid>
-    </item>
-    <item>
-      <title>暴力行為等処罰に関する法律違反（広島西署）</title>
-      <link>https://www.pref.hiroshima.lg.jp/site/police/kensu.html</link>
-      <description>10月22日、広島市西区草津南3丁目の集合住宅の一室で、被害者の顔面付近に刃物を突き付け、「刺しちゃろうか」などと言って脅したとして男（70）を現行犯逮捕。</description>
-      <pubDate>2026-10-22</pubDate>
-      <guid isPermaLink="false">ee60e6fab4583d7c16d65cc1ce087eeddd1b6929ea52f1c51a80d764f62d52fe</guid>
     </item>
   </channel>
 </rss>
